@@ -1,0 +1,290 @@
+{
+  "metadata": {
+    "name": "JAVASCRIPT-ADVANCED.JSNB",
+    "language_info": {
+      "name": "JavaScipt",
+      "version": "8.0"
+    }
+  },
+  "jsnbversion": "v0.1",
+  "cells": [
+    {
+      "code": "<h1>OBJECTS</h1>",
+      "status": "",
+      "output": "<h1>OBJECTS</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let person={\nname:\"Krrish\",\n  age:19,\n  isStudent:true,\n  rollno:101,\n};\n\nscrib.show(person);\n",
+      "status": "[1]<br><span style=\"font-size:8px\">1ms<span></span></span>",
+      "output": "{\n  \"name\": \"Krrish\",\n  \"age\": 19,\n  \"isStudent\": true,\n  \"rollno\": 101\n} <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Dot Notation Object</h1>",
+      "status": "",
+      "output": "<h1>Dot Notation Object</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let person={\nname:\"Krrish\",\n  age:19,\n  isStudent:true,\n  rollno:101,\n};\n\nscrib.show(person.age)\nscrib.show(person.rollno)",
+      "status": "[3]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "19 <br>101 <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Bracket notation object</h1>",
+      "status": "",
+      "output": "<h1>Bracket notation object</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let person={\nname:\"Krrish\",\n  age:19,\n  isStudent:true,\n  rollno:101,\n};\nscrib.show(person[\"name\"]);\nscrib.show(person[\"isStudent\"]);",
+      "status": "[4]<br><span style=\"font-size:8px\">1ms<span></span></span>",
+      "output": "Krrish <br>true <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Modifying Object Properties<h1>",
+      "status": "",
+      "output": "<h1>Modifying Object Properties</h1><h1></h1>",
+      "type": "html"
+    },
+    {
+      "code": "let person={\nname:\"Krrish\",\n  age:19,\n  isStudent:true,\n  rollno:101,\n};\n\nperson.name=\"Aanchal\";\nperson.age=21;\nscrib.show(person);\nperson[\"name\"]=\"krrish\";\nscrib.show(person);",
+      "status": "[6]<br><span style=\"font-size:8px\">1ms<span></span></span>",
+      "output": "{\n  \"name\": \"Aanchal\",\n  \"age\": 21,\n  \"isStudent\": true,\n  \"rollno\": 101\n} <br>{\n  \"name\": \"krrish\",\n  \"age\": 21,\n  \"isStudent\": true,\n  \"rollno\": 101\n} <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Adding New Properties</h1>",
+      "status": "",
+      "output": "<h1>Adding New Properties</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let person={\nname:\"Krrish\",\n  age:19,\n  isStudent:true,\n  rollno:101,\n};\nperson.city=\"Delhi\";\nscrib.show(person);",
+      "status": "[7]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "{\n  \"name\": \"Krrish\",\n  \"age\": 19,\n  \"isStudent\": true,\n  \"rollno\": 101,\n  \"city\": \"Delhi\"\n} <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Deleting Properties</h1>",
+      "status": "",
+      "output": "<h1>Deleting Properties</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let person={\nname:\"Krrish\",\n  age:19,\n  isStudent:true,\n  rollno:101,\n};\ndelete person.isStudent;\ndelete person.rollno;\nscrib.show(person)",
+      "status": "[8]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "{\n  \"name\": \"Krrish\",\n  \"age\": 19\n} <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Object Methods</h1>",
+      "status": "",
+      "output": "<h1>Object Methods</h1>",
+      "type": "html"
+    },
+    {
+      "code": "\nlet user = {\n  name: \"Raj\",\n  greet: function () {\n    scrib.show(\"namaste\");\n  }\n};\n\nuser.greet(); \n",
+      "status": "[11]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "namaste <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>This keyword</h1>",
+      "status": "",
+      "output": "<h1>This keyword</h1>",
+      "type": "html"
+    },
+    {
+      "code": "\nlet user = {\n  name: \"Raj\",\n  greet: function () {\n    scrib.show(\"Hello \" + this.name);\n  }\n};\n\nuser.greet(); \n",
+      "status": "[13]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "Hello Raj <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Looping through Objects </h1>",
+      "status": "",
+      "output": "<h1>Looping through Objects </h1>",
+      "type": "html"
+    },
+    {
+      "code": "let person={\nname:\"Krrish\",\n  age:19,\n  isStudent:true,\n  rollno:101,\n};\nfor(let key in person){\nscrib.show(key + \":\" + person[key])\n}",
+      "status": "[14]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "name:Krrish <br>age:19 <br>isStudent:true <br>rollno:101 <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Objects keys,values,entries</h1>",
+      "status": "",
+      "output": "<h1>Objects keys,values,entries</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let person={\nname:\"Krrish\",\n  age:19,\n  isStudent:true,\n  rollno:101,\n};\nscrib.show(Object.keys(person));\nscrib.show(Object.values(person));\nscrib.show(Object.entries(person));",
+      "status": "[15]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "[\n  \"name\",\n  \"age\",\n  \"isStudent\",\n  \"rollno\"\n] <br>[\n  \"Krrish\",\n  19,\n  true,\n  101\n] <br>[\n  [\n    \"name\",\n    \"Krrish\"\n  ],\n  [\n    \"age\",\n    19\n  ],\n  [\n    \"isStudent\",\n    true\n  ],\n  [\n    \"rollno\",\n    101\n  ]\n] <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>DOM</h1>",
+      "status": "",
+      "output": "<h1>DOM</h1>",
+      "type": "html"
+    },
+    {
+      "code": "<h1 id=\"h1\">Krrish</h1>",
+      "status": "",
+      "output": "<h1 id=\"h1\">Krrish</h1>",
+      "type": "html"
+    },
+    {
+      "code": "const h1 = document.querySelector(\"#h1\");\nh1.addEventListener(\"click\",function(){\n this.style.color=\"red\";\n})\n\n\n",
+      "status": "[14]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Dom - ID selector</h1>",
+      "status": "",
+      "output": "<h1>Dom - ID selector</h1>",
+      "type": "html"
+    },
+    {
+      "code": "<h2 id=\"heading\">Welcome to Sribbler</h2>\n<button id=\"btn\">Click me</button>",
+      "status": "",
+      "output": "<h2 id=\"heading\">Welcome to Sribbler</h2>\n<button id=\"btn\">Click me</button>",
+      "type": "html"
+    },
+    {
+      "code": "const heading = document.getElementById(\"heading\");\nconst btn = document.getElementById(\"btn\");\nbtn.addEventListener(\"click\",function(){\nheading.textContent = \"Thankyou\";\n  heading.style.color=\"blue\"\n})\n",
+      "status": "[19]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Dom - Class Selector</h1>",
+      "status": "",
+      "output": "<h1>Dom - Class Selector</h1>",
+      "type": "html"
+    },
+    {
+      "code": "<h2 class=\"h2\">Scribbler pr hum online coding kr skte hai</h2>\n<button class=\"btn\">changeText</button>",
+      "status": "",
+      "output": "<h2 class=\"h2\" style=\"color: green;\">Yesssssssssss</h2>\n<button class=\"btn\">changeText</button>",
+      "type": "html"
+    },
+    {
+      "code": "const h2 = document.getElementsByClassName(\"h2\")[0];\nconst btn = document.getElementsByClassName(\"btn\")[0];\n\nbtn.addEventListener(\"click\",function(){\nh2.textContent=\"Yesssssssssss\";\n  h2.style.color=\"Green\";\n})",
+      "status": "[22]<br><span style=\"font-size:8px\">1ms<span></span></span>",
+      "output": "",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Dom - Tag selector</h1>",
+      "status": "",
+      "output": "<h1>Dom - Tag selector</h1>",
+      "type": "html"
+    },
+    {
+      "code": "<p>this is para 1</p>\n<p>this is para 2</p>\n<p>this is para 3</p>",
+      "status": "",
+      "output": "<p>this is para 1</p>\n<p>this is para 2</p>\n<p>this is para 3</p>",
+      "type": "html"
+    },
+    {
+      "code": "const para = document.getElementsByTagName(\"p\")[0];\npara.addEventListener(\"click\",function(){\npara.style.color=\"purple\";\n})",
+      "status": "[26]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "",
+      "type": "code"
+    },
+    {
+      "code": "<h1>ForEach - Arrays methods</h1>",
+      "status": "",
+      "output": "<h1>ForEach - Arrays methods</h1>",
+      "type": "html"
+    },
+    {
+      "code": "\nlet nums = [1, 2, 3];\nnums.forEach((num) => {\n  scrib.show(num * 2);  // 2, 4, 6\n});",
+      "status": "[28]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "2 <br>4 <br>6 <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Map - Array methods</h1>",
+      "status": "",
+      "output": "<h1>Map - Array methods</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let nums = [1, 2, 3];\nlet squares = nums.map((n) => n * n);\n\nscrib.show(squares);  // [1, 4, 9]",
+      "status": "[30]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "[\n  1,\n  4,\n  9\n] <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1> JSON.stringify()</h1>",
+      "status": "",
+      "output": "<h1> JSON.stringify()</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let obj = { name: \"Aanchal\" };\nlet str = JSON.stringify(obj);\nscrib.show(str); // '{\"name\":\"Aanchal\"}'",
+      "status": "[31]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "{\"name\":\"Aanchal\"} <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Json Parse</h1>",
+      "status": "",
+      "output": "<h1>Json Parse</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let obj = { name: \"Aanchal\" };\nlet str = JSON.stringify(obj);\nscrib.show(str); // '{\"name\":\"Aanchal\"}'\nlet newObj = JSON.parse(str);\nscrib.show(newObj.name); // Aanchal",
+      "status": "[32]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "{\"name\":\"Aanchal\"} <br>Aanchal <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Promises</h1>",
+      "status": "",
+      "output": "<h1>Promises</h1>",
+      "type": "html"
+    },
+    {
+      "code": "let promise = new Promise((resolve, reject) => {\nresolve(\"Success\");\n}).then((res) => scrib.show(res))      // Output: Success\n.catch((err) => scrib.show(err));",
+      "status": "[35]<br><span style=\"font-size:8px\">1ms<span></span></span>",
+      "output": "Success <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Hosting</h1>",
+      "status": "",
+      "output": "<h1>Hosting</h1>",
+      "type": "html"
+    },
+    {
+      "code": "scrib.show(a); // undefined\nvar a = 10;\n\n",
+      "status": "[37]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "10 <br>",
+      "type": "code"
+    },
+    {
+      "code": "<h1>Callback functions</h1>",
+      "status": "",
+      "output": "<h1>Callback functions</h1>",
+      "type": "html"
+    },
+    {
+      "code": "function greet(name, callback) {\nconsole.log(\"Hi \" + name);\ncallback(); // Call the passed function\n}\n\ngreet(\"Aanchal\", () => scrib.show(\"Welcome!\"));",
+      "status": "[39]<br><span style=\"font-size:8px\">0ms<span></span></span>",
+      "output": "Welcome! <br>",
+      "type": "code"
+    }
+  ],
+  "source": "https://github.com/gopi-suvanam/scribbler",
+  "run_on_load": false
+}
